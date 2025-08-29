@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap - WebDev</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+      color: #fff !important;
+    }
+    .nav-link {
+      color: #fff !important;
+      margin-left: 15px;
+      transition: 0.3s;
+    }
+    .nav-link:hover, .nav-link.active {
+      color: #ffe082 !important;
+      transform: scale(1.05);
+    }
+
+    /* Header Section */
+    header {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      padding: 60px 20px;
+      border-radius: 0 0 60px 60px;
+      text-align: center;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      margin-bottom: 40px;
+    }
+    header h1 {
+      font-weight: bold;
+      font-size: 3rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    /* Content Section */
+    section {
+      background: #fff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      margin-bottom: 50px;
+    }
+
+    h3 {
+      margin-top: 20px;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(90deg, #2575fc, #6a11cb);
+      color: white;
+      padding: 15px;
+      border-radius: 40px 40px 0 0;
+    }
+
+    /* Back to Home Button */
+    .back-home-btn {
+      display: block;
+      margin: 30px auto 0 auto;
+      font-size: 1.1rem;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg shadow sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">CET138 Portfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        <li class="nav-item"><a class="nav-link active" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<header>
+  <h1>Bootstrap ✨</h1>
+  <p>The CSS framework that makes web development faster and responsive</p>
+</header>
+
+<!-- Content -->
+<section class="container">
+  <h3 class="text-primary">Definition</h3>
+  <p>Bootstrap is a popular CSS framework that provides pre-designed components and responsive layouts for web development.</p>
+
+  <h3 class="text-primary">Importance</h3>
+  <p>It speeds up development, ensures mobile responsiveness, and helps create professional-looking websites easily.</p>
+
+  <h3 class="text-primary">Features</h3>
+  <ul>
+    <li>Pre-styled components like navbars, buttons, and forms.</li>
+    <li>Responsive grid system.</li>
+    <li>Built-in themes and utilities.</li>
+    <li>Compatible with all modern browsers.</li>
+  </ul>
+
+  
+<!-- Footer -->
+<footer class="text-center">
+  &copy; 2025 Full Stack Development ePortfolio |  Designed and Developed by Rakshya Gyawali
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
